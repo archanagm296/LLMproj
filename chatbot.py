@@ -7,9 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/1jC7zLkkJ9tA9NFxv-bdvkYqGx6yWOZid
 """
 
-pip install streamlit
-
-pip install -q -U google-genai
 
 import streamlit as st
 from google import genai
